@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Ganashree%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20%C2%B7%20Data%20Analytics&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ganashree R banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5DFC,50:B26BF0,100:F9A8D4&height=210&section=header&text=Ganashree%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20%C2%B7%20Data%20Analytics&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ganashree R banner" />
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=B9A8FF&center=true&vCenter=true&width=520&lines=Building+Django+apps+end+to+end;Turning+raw+data+into+Power+BI+dashboards;Always+learning%2C+always+shipping" alt="Typing SVG" />
@@ -72,4 +72,4 @@
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5DFC,50:B26BF0,100:F9A8D4&height=110&section=footer" width="100%" alt="" />
