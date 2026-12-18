@@ -1,18 +1,11 @@
-<!--
-💼 Professional GitHub Profile README Template
-📌 Replace all capitalized placeholders with your own details
-📌 Delete sections you don't need
-📌 Customize colors and badges as you prefer
--->
-
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=YOUR_COLOR_CODE&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Ganashree R;Python Fullstack + Data Analytics;Engineer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7C5CFF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Ganashree+R+%F0%9F%91%8B;Python+Full+Stack+Developer;Django+%C2%B7+SQL+%C2%B7+Power+BI" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=YOUR_COLOR_CODE&style=flat-square" alt="Profile views" />
-  <a href="#contact">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=GanashreeRaj&label=Profile%20Views&color=7C5CFF&style=flat-square" alt="Profile views" />
+  <a href="#-contact">
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=flat-square" alt="Open to opportunities" />
   </a>
 </p>
 
@@ -20,163 +13,63 @@
 
 ## 🎯 About Me
 
-> *"YOUR_MOTTO_OR_TAGLINE"*
+> *"Ship something, then test it."*
 
-Brief introduction about yourself. Include:
-- 🎓 **Your Degree** – Your University (Year)
-- 💼 **Your Experience** – Brief highlight
-- 🏆 **Your Key Achievement**
-- 🌟 **Your Passion / What you do**
-
----
-
-## ⚙️ Core Competencies
-
-<!-- Replace with your own skills. Use the format below -->
-
-### 📊 Technical Skills (or Category 1)
-![Skill 1](https://img.shields.io/badge/Skill_1-Percentage_or_Level-COLOR_CODE?style=for-the-badge&logo=logo_name&logoColor=white)
-![Skill 2](https://img.shields.io/badge/Skill_2-Level-COLOR_CODE?style=for-the-badge&logo=logo_name&logoColor=white)
-
-### 🎓 Professional Skills (or Category 2)
-![Skill 3](https://img.shields.io/badge/Skill_3-Level-COLOR_CODE?style=for-the-badge&logo=logo_name&logoColor=white)
-![Skill 4](https://img.shields.io/badge/Skill_4-Level-COLOR_CODE?style=for-the-badge)
-
-### 🧠 Soft Skills
-![Skill 5](https://img.shields.io/badge/Skill_5-Level-COLOR_CODE?style=for-the-badge)
-![Skill 6](https://img.shields.io/badge/Skill_6-Level-COLOR_CODE?style=for-the-badge)
-
-### 🛠️ Tools & Technologies
-![Tool 1](https://img.shields.io/badge/Tool_1-Level-COLOR_CODE?style=for-the-badge)
-![Tool 2](https://img.shields.io/badge/Tool_2-Level-COLOR_CODE?style=for-the-badge)
+- 🎓 **B.E. in Electronics & Communication** – Vidyavardhaka College of Engineering (2026)
+- 💼 **Python Full Stack & Data Science Intern** at PySpiders
+- 📊 Previously a **Data Analytics Intern** at iRobo Automation, building Power BI dashboards
+- 🌱 Currently building Django apps end to end and looking for an entry-level role
 
 ---
 
-## 💼 Professional Experience
-
-### 🚀 Job Title | **Company Name, Location**
-*Start Date – End Date*
-
-- Bullet point describing your responsibility/achievement
-- Another key accomplishment with measurable impact
-- Technologies or skills used
-
-### 📚 Previous Job Title | **Previous Company**
-*Start Date – End Date*
-
-- Achievement or responsibility
-- Another achievement
-
----
-
-## 🎓 Education
-
-| Degree | Institution | Year |
-|--------|-------------|------|
-| **Your Degree** | University/College Name | Year |
-| **Previous Degree** | Institution Name | Year |
-
-### 📜 Certifications
-- Certification Name – Issuing Organization (Year)
-- Certification Name – Issuing Organization (Year)
-
----
-
-## 🏆 Key Achievements
+## ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Metric_1-Value-COLOR_CODE?style=flat-square" />
-  <img src="https://img.shields.io/badge/Metric_2-Value-COLOR_CODE?style=flat-square" />
-  <img src="https://img.shields.io/badge/Metric_3-Value-COLOR_CODE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
-- ✅ Achievement 1 with measurable impact
-- ✅ Achievement 2
-- ✅ Achievement 3
-- ✅ Achievement 4
 
 ---
 
 ## 📌 Featured Projects
 
-| Project | Description | Impact/Outcome |
-|---------|-------------|-----------------|
-| **Project Name 1** | Brief description | Result or metric |
-| **Project Name 2** | Brief description | Result or metric |
-| **Project Name 3** | Brief description | Result or metric |
+| Project | What it does | Built with |
+|---------|--------------|------------|
+| [**CraveX**](https://github.com/GanashreeRaj/CraveX_Food_Delivery_Platform) | Multi-role food delivery platform with 5 dashboards, cart, coupons and order tracking | Python · Django · SQL |
+| [**FitTrack**](https://github.com/GanashreeRaj/RepRecord) | Workout tracker that auto-detects personal records and updates goals and streaks | Python · Django · SQL |
+| [**Jarvis AI Assistant**](https://github.com/GanashreeRaj/jarvis_ai_assistant) | Chat-style AI assistant web app with a responsive interface | Python · Django · JavaScript |
 
 ---
 
-## 💻 Technical Skills (Detailed)
-
-<!-- Optional: More detailed skill breakdown -->
-
-| Category | Skills |
-|----------|--------|
-| Programming Languages | Python, Java, C++, etc. |
-| Frameworks & Libraries | React, Django, etc. |
-| Tools & Platforms | Git, Docker, AWS, etc. |
-| Databases | MySQL, PostgreSQL, MongoDB |
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=YOUR_COLOR_CODE&icon_color=YOUR_COLOR_CODE" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=YOUR_COLOR_CODE" width="45%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GanashreeRaj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C5CFF&icon_color=7C5CFF" width="48%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GanashreeRaj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C5CFF" width="45%" alt="Top languages" />
 </p>
 
 ---
 
-## 📫 Contact Me
-
-<p align="center" id="contact">
-  I'm open to **OPPORTUNITY_TYPES** (e.g., internships, collaborations, job opportunities, freelance work).
-</p>
+## 📫 Contact
 
 <p align="center">
-  <a mailto:href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-YOUR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://ganashreeraj.github.io/Ganashree-R-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="tel:+91XXXXXXXXXX">
-    <img src="https://img.shields.io/badge/Phone-%2B91_XXXXXXXXXX-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  <a href="mailto:ganashree.raj19@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-Your_Name-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com/in/gana-raj">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Your_Username-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🌟 Extras (Optional)
-
-### 🏅 Hackathons & Competitions
-- Competition Name – Achievement (Year)
-- Competition Name – Achievement (Year)
-
-### 🗣️ Languages
-- Language 1 (Fluent)
-- Language 2 (Intermediate)
-
-### 🎯 Interests
-- Interest 1 | Interest 2 | Interest 3 | Interest 4
-
----
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=YOUR_FAVORITE_QUOTE&author=YOUR_NAME" />
 </p>
 
 <p align="center">
   <i>Let's connect and grow together!</i>
-  <br/>
-  <img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4%20for%20learning-COLOR_CODE?style=flat-square" />
 </p>
