@@ -1,11 +1,13 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7C5CFF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Ganashree+R+%F0%9F%91%8B;Python+Full+Stack+Developer;Django+%C2%B7+SQL+%C2%B7+Power+BI" alt="Typing SVG" />
-</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Ganashree%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20%C2%B7%20Data%20Analytics&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ganashree R banner" />
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=B9A8FF&center=true&vCenter=true&width=520&lines=Building+Django+apps+end+to+end;Turning+raw+data+into+Power+BI+dashboards;Always+learning%2C+always+shipping" alt="Typing SVG" />
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GanashreeRaj&label=Profile%20Views&color=7C5CFF&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=GanashreeRaj&label=Profile%20Views&color=7C5CFF&style=for-the-badge" alt="Profile views" />
   <a href="#-contact">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=flat-square" alt="Open to opportunities" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge" alt="Open to opportunities" />
   </a>
 </p>
 
@@ -15,10 +17,10 @@
 
 > *"Ship something, then test it."*
 
-- 🎓 **B.E. in Electronics & Communication** – Vidyavardhaka College of Engineering (2026)
+- 🎓 **B.E. in Electronics & Communication**, Vidyavardhaka College of Engineering (2026)
 - 💼 **Python Full Stack & Data Science Intern** at PySpiders
 - 📊 Previously a **Data Analytics Intern** at iRobo Automation, building Power BI dashboards
-- 🌱 Currently building Django apps end to end and looking for an entry-level role
+- 🌱 Looking for an entry-level role where I can contribute and keep growing
 
 ---
 
@@ -29,6 +31,7 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <br/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
@@ -39,19 +42,18 @@
 
 ## 📌 Featured Projects
 
-| Project | What it does | Built with |
-|---------|--------------|------------|
-| [**CraveX**](https://github.com/GanashreeRaj/CraveX_Food_Delivery_Platform) | Multi-role food delivery platform with 5 dashboards, cart, coupons and order tracking | Python · Django · SQL |
-| [**FitTrack**](https://github.com/GanashreeRaj/RepRecord) | Workout tracker that auto-detects personal records and updates goals and streaks | Python · Django · SQL |
-| [**Jarvis AI Assistant**](https://github.com/GanashreeRaj/jarvis_ai_assistant) | Chat-style AI assistant web app with a responsive interface | Python · Django · JavaScript |
+| | Project | What it does | Built with |
+|:-:|---------|--------------|------------|
+| 🍔 | [**CraveX**](https://github.com/GanashreeRaj/CraveX_Food_Delivery_Platform) | Multi-role food delivery platform with 5 dashboards, cart, coupons and order tracking | Python · Django · SQL |
+| 💪 | [**FitTrack**](https://github.com/GanashreeRaj/RepRecord) | Workout tracker that auto-detects personal records and updates goals and streaks | Python · Django · SQL |
+| 🤖 | [**Jarvis AI Assistant**](https://github.com/GanashreeRaj/jarvis_ai_assistant) | Chat-style AI assistant web app with a responsive interface | Python · Django · JavaScript |
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GanashreeRaj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C5CFF&icon_color=7C5CFF" width="48%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GanashreeRaj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C5CFF" width="45%" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GanashreeRaj&layout=donut&langs_count=5&hide_border=false&border_color=7C5CFF&border_radius=16&bg_color=0D1117&title_color=B9A8FF&text_color=C9D1D9&custom_title=Most%20Used%20Languages" width="55%" alt="Most used languages" />
 </p>
 
 ---
@@ -70,6 +72,4 @@
   </a>
 </p>
 
-<p align="center">
-  <i>Let's connect and grow together!</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
